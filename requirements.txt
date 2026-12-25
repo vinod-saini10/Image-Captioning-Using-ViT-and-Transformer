@@ -1,0 +1,6 @@
+numpy
+Pillow
+tqdm
+nltk
+streamlit
+#".venv\Scripts\python.exe" -m streamlit run app.py
